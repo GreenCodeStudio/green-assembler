@@ -12,10 +12,12 @@ jobs:
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v3
-      - name: Setup yarn
-        uses: borales/actions-yarn@v2.0.0
-        with:
-          cmd: install
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+
+      - name: Install Yarn
+        run: npm install -g yarn
+
       - name: Build
         run: yarn; yarn build
       - uses: actions/upload-artifact@v4
