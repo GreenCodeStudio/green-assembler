@@ -1,0 +1,18 @@
+{
+    "name": "green-assembler",
+    "version": "1.0.0",
+    "main": "index.js",
+    "repository": "https://github.com/GreenCodeStudio/green-assembler.git",
+    "author": "Green Code Studio",
+    "license": "MIT",
+    "mode": "module",
+    "scripts": {
+        "build": "webpack --mode production",
+        "buildDev": "webpack --mode development --watch"
+    },
+    "dependencies": {
+        "webpack-cli": "^6.0.1",
+        "webpack": "^5.102.1",
+        "copy-webpack-plugin": "^12.0.2"
+    }
+}
